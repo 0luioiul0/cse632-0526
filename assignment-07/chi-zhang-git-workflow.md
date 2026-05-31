@@ -49,7 +49,7 @@ nothing added to commit but untracked files present (use "git add" to track)
 ```
 
 ## Pull Request URL
-<TO BE FILLED AFTER OPENING THE PR ON GITHUB>
+https://github.com/0luioiul0/cse632-0526/pull/1
 
 ## Latest Commit Hash
 07fbbdcacdf9da5982377964360f4b480227cdad
