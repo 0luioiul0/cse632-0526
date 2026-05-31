@@ -52,7 +52,7 @@ nothing added to commit but untracked files present (use "git add" to track)
 <TO BE FILLED AFTER OPENING THE PR ON GITHUB>
 
 ## Latest Commit Hash
-<TO BE FILLED WITH FULL SHA FROM `git rev-parse HEAD`>
+07fbbdcacdf9da5982377964360f4b480227cdad
 
 ## Merge Conflict Summary
 I created two branches off `main`, `feature/readme-conflict-a` and
